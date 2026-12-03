@@ -5501,7 +5501,7 @@ Herbert York
 
 **284**　拨款听证会证词见Carney and Way, eds., *Politics 1964*, 296-304。
 
-**284**　库布里克阅读核战略著作的情况，见Paul S. Boyer, *Fallout: A Historian Reflects on America’s Half-Century Encounter with Nuclear Weapon* (Columbus: Ohio State University Press, 1998), 97。《奇爱博士》诞生过程的叙述，见*[http:~/www.krusch.com/kubricklQo5.html](http://http:~/www.krusch.com/kubricklQo5.html)*；以及Peter Bogdanovich, “What They Say About Stanley Kubrick,” NYTM，1999年7月4日。
+**284**　库布里克阅读核战略著作的情况，见Paul S. Boyer, *Fallout: A Historian Reflects on America’s Half-Century Encounter with Nuclear Weapon* (Columbus: Ohio State University Press, 1998), 97。《奇爱博士》诞生过程的叙述，见*http:~/www.krusch.com/kubricklQo5.html*；以及Peter Bogdanovich, “What They Say About Stanley Kubrick,” NYTM，1999年7月4日。
 
 **286**　*“到1月20日，每10名……中就有4人”*：哈里斯民调，LAT，1964年1月20日。来自*Lisbon Falls* (Maine) *Enterprise*的漫画剪报见MCSL, Press Reports, 3 of 3 folder。
 
